@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* 
+  Global Styles 
+  Using standard CSS here to avoid IDE linting errors with @theme/@apply 
+  The 'brand' colors are also defined in tailwind.config.js for utility class usage.
+*/
+body {
+  margin: 0;
+  background-color: #121212;
+  color: white;
+  font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
